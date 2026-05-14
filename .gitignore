@@ -1,0 +1,17 @@
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs or temp output
+*.log
+*.tmp
+
+# Local env overrides
+.env
